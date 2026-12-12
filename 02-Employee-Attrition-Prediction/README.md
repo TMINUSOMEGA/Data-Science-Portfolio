@@ -44,4 +44,67 @@ The notebook includes:
 6. Filling missing categorical values with `"Missing"`.
 7. Encoding categorical features using LabelEncoder.
 
-The target classes were
+The target classes were encoded as `No` and `Yes`.
+
+## Model Development
+
+The model used was **HistGradientBoostingClassifier** from Scikit-learn.
+
+A sample of 30,000 training records was used for hyperparameter tuning with GridSearchCV.
+
+The search evaluated:
+
+- Learning rates: 0.05 and 0.1
+- Maximum depths: 3 and 6
+- Maximum iterations: 100 and 200
+- Cross-validation folds: 3
+
+The selected parameters were:
+
+| Parameter | Selected value |
+|---|---:|
+| Learning rate | 0.1 |
+| Maximum depth | 3 |
+| Maximum iterations | 100 |
+
+The selected model was then trained on the full training dataset.
+
+## Results
+
+| Metric | Result |
+|---|---:|
+| Best cross-validation ROC AUC | 0.82831 |
+| Kaggle public score | 0.83411 |
+
+The cross-validation result was obtained during hyperparameter tuning on a 30,000-row sample. The Kaggle score is a separate competition evaluation.
+
+## Submission
+
+The trained model generated attrition probabilities for the test dataset, which were saved in `submission.csv` using the required competition format.
+
+## Key Learnings
+
+Through this project, I practiced:
+
+- Exploring a large structured dataset.
+- Understanding class distribution.
+- Preparing numerical and categorical features.
+- Encoding categorical variables.
+- Using gradient boosting for binary classification.
+- Tuning hyperparameters with GridSearchCV.
+- Evaluating models using ROC AUC.
+- Preparing predictions for a Kaggle competition.
+
+## Future Improvements
+
+Possible improvements include:
+
+- Testing additional classification algorithms.
+- Using a pipeline to make preprocessing and validation more consistent.
+- Comparing different feature-encoding strategies.
+- Exploring feature importance and model interpretation.
+- Performing more extensive hyperparameter optimization.
+
+---
+
+**Project Status:** Completed
