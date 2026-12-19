@@ -17,6 +17,8 @@ This repository contains projects I have completed while learning and practicing
 | 07 | [Bank Customer Churn Prediction](07-Bank-Customer-Churn-Prediction/) | Classification |
 | 08 | [Airline Passenger Satisfaction](08-Airline-Passenger-Satisfaction/) | Classification |
 
+| 09 | [Employee Attrition Prediction — Playground S6E12](09-Employee-Attrition-Playground-S6E12/) | Classification |
+
 ## Technologies & Tools
 
 - Python
